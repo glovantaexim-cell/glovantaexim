@@ -32,8 +32,8 @@ export default function PremiumHeader() {
             <span className="flex h-12 w-12 items-center justify-center overflow-hidden rounded-full border border-[#d4e2e7] bg-white shadow-[0_5px_15px_rgba(5,40,61,0.08)] transition-transform duration-300 group-hover:-rotate-3 group-hover:scale-105">
               <Image src="/logo.png" alt="" width={48} height={48} className="h-full w-full object-cover" />
             </span>
-            <span className="hidden sm:block">
-              <span className="block text-[17px] font-bold tracking-[-0.04em] text-[#062b43]">Glovanta Exim</span>
+            <span className="block min-w-0">
+              <span className="block whitespace-nowrap text-[15px] font-bold tracking-[-0.04em] text-[#062b43] sm:text-[17px]">Glovanta Exim</span>
               <span className="mt-0.5 block text-[9px] font-bold uppercase tracking-[0.16em] text-[#4784a0]">Global trade solutions</span>
             </span>
           </Link>
