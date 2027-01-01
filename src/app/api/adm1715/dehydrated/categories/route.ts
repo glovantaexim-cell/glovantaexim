@@ -18,7 +18,7 @@ function verifyAuth(req: NextRequest) {
 }
 
 /**
- * GET /api/admin/dehydrated/categories
+ * GET /api/adm1715/dehydrated/categories
  * Get all dehydrated categories
  */
 export async function GET() {
@@ -38,7 +38,7 @@ export async function GET() {
 }
 
 /**
- * POST /api/admin/dehydrated/categories
+ * POST /api/adm1715/dehydrated/categories
  * Create a new category
  */
 export async function POST(req: NextRequest) {
@@ -110,7 +110,7 @@ export async function POST(req: NextRequest) {
 }
 
 /**
- * PUT /api/admin/dehydrated/categories/[id]
+ * PUT /api/adm1715/dehydrated/categories/[id]
  * Update a category
  */
 export async function PUT(req: NextRequest) {
@@ -206,7 +206,7 @@ export async function PUT(req: NextRequest) {
 }
 
 /**
- * DELETE /api/admin/dehydrated/categories/[id]
+ * DELETE /api/adm1715/dehydrated/categories/[id]
  * Delete a category
  */
 export async function DELETE(req: NextRequest) {

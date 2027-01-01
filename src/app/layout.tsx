@@ -3,6 +3,8 @@ import { Inter } from 'next/font/google';
 import './globals.css';
 import { SITE_CONFIG } from '@/lib/constants';
 import ClientLayout from './ClientLayout';
+import { Analytics } from '@/components/shared/Analytics';
+import StickyWhatsApp from '@/components/shared/StickyWhatsApp';
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -74,29 +76,16 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://res.cloudinary.com" />
         
-        {/* Google Analytics - loaded after interactive */}
-        <script
-          async
-          src="https://www.googletagmanager.com/gtag/js?id=G-WG7MYLJK9C"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-WG7MYLJK9C', {
-                'page_path': window.location.pathname,
-                'send_page_view': false
-              });
-            `,
-          }}
-        />
+
       </head>
       <body className={inter.className} suppressHydrationWarning>
         <ClientLayout>
           {children}
         </ClientLayout>
+        {/* Analytics loaded after page is interactive - reduces TBT */}
+        <Analytics />
+        {/* Sticky WhatsApp button - appears after 3s delay */}
+        <StickyWhatsApp />
       </body>
     </html>
   );

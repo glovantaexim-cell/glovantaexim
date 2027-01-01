@@ -18,7 +18,7 @@ const features = [
   },
   {
     title: 'Global Reach',
-    description: 'Exporting to 50+ countries with established logistics networks',
+    description: 'Worldwide export with established logistics networks to USA, UK, Europe, Middle East, and Asia-Pacific',
   },
   {
     title: 'Custom Solutions',
@@ -26,7 +26,7 @@ const features = [
   },
   {
     title: 'Expert Support',
-    description: '24/7 customer service with dedicated account managers',
+    description: 'Responsive customer service with dedicated support for your export requirements',
   },
 ];
 

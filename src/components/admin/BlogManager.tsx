@@ -56,7 +56,7 @@ export function BlogManager({
   const fetchBlogs = async () => {
     try {
       setLoading(true);
-      const response = await fetch('/api/admin/blogs');
+      const response = await fetch('/api/adm1715/blogs');
       if (response.ok) {
         const data = await response.json();
         setBlogs(data);
@@ -72,7 +72,7 @@ export function BlogManager({
     if (!confirm('Are you sure you want to delete this blog?')) return;
 
     try {
-      const response = await fetch(`/api/admin/blogs/${id}`, { method: 'DELETE' });
+      const response = await fetch(`/api/adm1715/blogs/${id}`, { method: 'DELETE' });
       if (response.ok) {
         setBlogs(blogs.filter((blog) => blog.id !== id));
       }
@@ -83,7 +83,7 @@ export function BlogManager({
 
   const handleDuplicate = async (blog: Blog) => {
     try {
-      const response = await fetch('/api/admin/blogs', {
+      const response = await fetch('/api/adm1715/blogs', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

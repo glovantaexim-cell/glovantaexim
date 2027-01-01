@@ -118,24 +118,24 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4 text-gray-600 leading-relaxed">
                 <p>
-                  Glovanta Exim is dedicated to showcasing India&apos;s finest offerings to the global market. 
-                  We specialize in sourcing spices, dehydrated ingredients, and textiles 
-                  for international buyers, serving customers in over 50 countries.
+                  Glovanta Exim is an exporter based in Surat, Gujarat, India, dedicated to connecting Indian products with international buyers. 
+                  We specialize in sourcing and exporting spices, dehydrated ingredients, and home & hotel textiles 
+                  to importers, distributors, and manufacturers worldwide.
                 </p>
                 <p>
-                  We work closely with trusted farmers, manufacturers, and specialists 
-                  across India. This extensive network allows us to source excellent items while 
-                  maintaining high standards for markets including the USA, Europe, Middle East, and Asia-Pacific.
+                  We work closely with trusted manufacturers and suppliers 
+                  across India. This extensive network allows us to source quality products while 
+                  maintaining high standards for markets including the USA, UK, Europe, Middle East, and Asia-Pacific.
                 </p>
                 <p>
-                  Our commitment to transparency, customer satisfaction, and reliable supply chains drives everything 
-                  we do. We strive to be your trusted partner, delivering exceptional service 
-                  with every order, backed by proper documentation and certifications.
+                  Our commitment to transparency, reliable supply chains, and customer satisfaction drives everything 
+                  we do. We provide complete documentation support, including Certificate of Analysis (CoA), 
+                  phytosanitary certificates, and certificates of origin for smooth international trade.
                 </p>
                 <p>
                   <strong>Why Choose Glovanta Exim:</strong> Direct sourcing relationships, 
-                  flexible solutions, competitive pricing, consistent availability, 
-                  and comprehensive documentation support for smooth international trade.
+                  bulk and private-label options, competitive pricing, samples available, 
+                  and comprehensive export documentation support.
                 </p>
               </div>
               <div className="mt-8">

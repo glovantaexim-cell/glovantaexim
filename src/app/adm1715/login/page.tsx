@@ -34,7 +34,7 @@ export default function AdminLoginPage() {
         // Store auth token
         localStorage.setItem('adminAuth', 'true');
         localStorage.setItem('adminEmail', email);
-        router.push('/admin');
+        router.push('/adm1715');
       } else {
         setError('Invalid email or password');
         setLoading(false);

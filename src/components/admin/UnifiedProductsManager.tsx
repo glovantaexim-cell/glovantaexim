@@ -65,7 +65,7 @@ export function UnifiedProductsManager({
 
       // Fetch only regular products (from products table)
       try {
-        const productsRes = await fetch('/api/admin/products');
+        const productsRes = await fetch('/api/adm1715/products');
         if (productsRes.ok) {
           const productsData = await productsRes.json();
           if (Array.isArray(productsData)) {
@@ -152,8 +152,8 @@ export function UnifiedProductsManager({
     try {
       const endpoint =
         type === 'dehydrated'
-          ? `/api/admin/dehydrated/products/${id}`
-          : `/api/admin/products/${id}`;
+          ? `/api/adm1715/dehydrated/products/${id}`
+          : `/api/adm1715/products/${id}`;
 
       const response = await fetch(endpoint, { method: 'DELETE' });
 
@@ -169,8 +169,8 @@ export function UnifiedProductsManager({
     try {
       const endpoint =
         product.type === 'dehydrated'
-          ? '/api/admin/dehydrated/products'
-          : '/api/admin/products';
+          ? '/api/adm1715/dehydrated/products'
+          : '/api/adm1715/products';
 
       const response = await fetch(endpoint, {
         method: 'POST',

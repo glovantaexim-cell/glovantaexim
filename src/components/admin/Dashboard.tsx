@@ -29,7 +29,7 @@ export function Dashboard({ onNavigate }: { onNavigate: (page: string) => void }
   useEffect(() => {
     const fetchStats = async () => {
       try {
-        const response = await fetch('/api/admin/stats');
+        const response = await fetch('/api/adm1715/stats');
         if (response.ok) {
           const data = await response.json();
           setStats(data);

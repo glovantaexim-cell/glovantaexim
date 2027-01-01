@@ -171,25 +171,6 @@ export default function ProductDetailView({
               </div>
             </motion.div>
 
-            {/* Quick Stats Bar */}
-            <motion.div variants={fadeUp} className="grid grid-cols-2 gap-px bg-slate-100 rounded-3xl overflow-hidden sm:grid-cols-3 border border-slate-100">
-              <div className="bg-white p-6">
-                <h2 className="text-xs uppercase tracking-wider text-slate-400 font-semibold">Markets</h2>
-                <p className="mt-1 text-sm font-medium text-slate-900">{product.exportMarkets[0]} & {product.exportMarkets.length - 1} more</p>
-              </div>
-              <div className="bg-white p-6">
-                <h2 className="text-xs uppercase tracking-wider text-slate-400 font-semibold">Certified</h2>
-                <p className="mt-1 text-sm font-medium text-slate-900 truncate">{product.certifications[0]}</p>
-              </div>
-              <div className="bg-white p-6 col-span-2 sm:col-span-1">
-                <h2 className="text-xs uppercase tracking-wider text-slate-400 font-semibold">Packaging</h2>
-                <p className="mt-1 text-sm font-medium text-slate-900 truncate">{product.packaging[0]}</p>
-              </div>
-            </motion.div>
-
-            {/* Divider */}
-            <div className="h-px w-full bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
-
             {/* Overview & Features */}
             <motion.div variants={fadeUp} className="space-y-10">
               <div>

@@ -77,7 +77,7 @@ export function InquiriesManager({
   const fetchInquiries = async () => {
     try {
       setLoading(true);
-      const response = await fetch('/api/admin/inquiries');
+      const response = await fetch('/api/adm1715/inquiries');
       if (response.ok) {
         const data = await response.json();
         setInquiries(data);
@@ -91,7 +91,7 @@ export function InquiriesManager({
 
   const fetchStats = async () => {
     try {
-      const response = await fetch('/api/admin/inquiries/stats');
+      const response = await fetch('/api/adm1715/inquiries/stats');
       if (response.ok) {
         const data = await response.json();
         setStats(data);
@@ -105,7 +105,7 @@ export function InquiriesManager({
     if (!confirm('Are you sure you want to delete this inquiry?')) return;
 
     try {
-      const response = await fetch(`/api/admin/inquiries/${id}`, { method: 'DELETE' });
+      const response = await fetch(`/api/adm1715/inquiries/${id}`, { method: 'DELETE' });
       if (response.ok) {
         setInquiries(inquiries.filter((inquiry) => inquiry.id !== id));
         fetchStats(); // Refresh stats
@@ -117,7 +117,7 @@ export function InquiriesManager({
 
   const handleStatusUpdate = async (id: number, status: string, notes?: string) => {
     try {
-      const response = await fetch(`/api/admin/inquiries/${id}`, {
+      const response = await fetch(`/api/adm1715/inquiries/${id}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ status, notes }),

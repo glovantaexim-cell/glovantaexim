@@ -18,7 +18,7 @@ export default function AdminDashboard() {
     const isAuthenticated = localStorage.getItem('adminAuth');
 
     if (!isAuthenticated) {
-      router.push('/admin/login');
+      router.push('/adm1715/login');
       return;
     }
 
@@ -113,7 +113,7 @@ export default function AdminDashboard() {
                 window.location.href = `/admin/blogs/view/${id}`;
               }}
               onAddBlog={() => {
-                window.location.href = '/admin/blogs/add';
+                window.location.href = '/adm1715/blogs/add';
               }}
             />
           </div>

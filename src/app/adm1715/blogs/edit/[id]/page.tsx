@@ -564,15 +564,21 @@ export default function EditBlogPage() {
 
                 <div>
                   <label className="block text-sm font-medium text-slate-700 mb-2">
-                    Category
+                    Category *
                   </label>
-                  <input
-                    type="text"
+                  <select
                     value={formData.category}
                     onChange={(e) => setFormData(prev => ({ ...prev, category: e.target.value }))}
                     className="w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
-                    placeholder="Blog category"
-                  />
+                    required
+                  >
+                    <option value="">Select a category</option>
+                    <option value="Spices">Spices</option>
+                    <option value="Dehydrated Products">Dehydrated Products</option>
+                    <option value="Textiles">Textiles</option>
+                    <option value="Export Guide">Export Guide</option>
+                    <option value="Quality Standards">Quality Standards</option>
+                  </select>
                 </div>
               </div>
 

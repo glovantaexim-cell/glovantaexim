@@ -200,9 +200,9 @@ export default function AddBlogPage() {
     setIsLoading(true);
 
     try {
-      console.log('[Frontend] Sending request to /api/admin/blogs');
+      console.log('[Frontend] Sending request to /api/adm1715/blogs');
       
-      const response = await fetch('/api/admin/blogs', {
+      const response = await fetch('/api/adm1715/blogs', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
@@ -214,7 +214,7 @@ export default function AddBlogPage() {
         const result = await response.json();
         console.log('[Frontend] Blog created successfully:', result);
         alert('Blog post created successfully!');
-        router.push('/admin?page=blogs');
+        router.push('/adm1715?page=blogs');
       } else {
         const error = await response.json();
         console.error('[Frontend] Create blog failed:', error);
@@ -534,15 +534,21 @@ export default function AddBlogPage() {
 
                 <div>
                   <label className="block text-sm font-medium text-slate-700 mb-2">
-                    Category
+                    Category *
                   </label>
-                  <input
-                    type="text"
+                  <select
                     value={formData.category}
                     onChange={(e) => setFormData(prev => ({ ...prev, category: e.target.value }))}
                     className="w-full px-3 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
-                    placeholder="Blog category"
-                  />
+                    required
+                  >
+                    <option value="">Select a category</option>
+                    <option value="Spices">Spices</option>
+                    <option value="Dehydrated Products">Dehydrated Products</option>
+                    <option value="Textiles">Textiles</option>
+                    <option value="Export Guide">Export Guide</option>
+                    <option value="Quality Standards">Quality Standards</option>
+                  </select>
                 </div>
               </div>
 

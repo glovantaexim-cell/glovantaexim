@@ -7,6 +7,8 @@ import Link from 'next/link';
 import { PRODUCT_CATEGORIES, SITE_CONFIG } from '@/lib/constants';
 import { getWhatsAppLink } from '@/lib/utils';
 import HeroBackground from './HeroBackground';
+import TrustStrip from './TrustStrip';
+import CatalogueSection from './CatalogueSection';
 
 const categoryImages = ['/spices-card.png', '/dehydrated-card.png', '/textile-card.png'];
 
@@ -27,19 +29,22 @@ export default function PremiumHome() {
 
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-[#062b43]">
+      <section className="relative isolate overflow-hidden bg-[#062b43] h-[calc(100vh-72px)] min-h-[500px]">
         <HeroBackground />
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(4,34,53,0.98)_0%,rgba(4,34,53,0.92)_34%,rgba(4,34,53,0.54)_58%,rgba(4,34,53,0.16)_100%)]" />
         <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#062b43] to-transparent" />
 
-        <div className="relative mx-auto flex min-h-[650px] max-w-7xl items-center px-5 py-20 sm:px-6 lg:min-h-[710px] lg:px-8">
+        <div className="relative mx-auto flex h-full max-w-7xl items-center px-5 py-8 sm:px-6 lg:px-8">
           <motion.div initial="hidden" animate="visible" variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.12, delayChildren: 0.08 } } }} className="max-w-3xl">
             <motion.div variants={heroChildren} transition={{ duration: 0.55, ease: 'easeOut' }} className="inline-flex items-center gap-2 rounded-full border border-[#87d1e0]/35 bg-white/10 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.16em] text-[#bcecf2] backdrop-blur-sm">
               <Sparkles className="h-3.5 w-3.5 text-[#f2a15b]" /> Premium Indian goods, globally connected
             </motion.div>
             <motion.h1 variants={heroChildren} transition={{ duration: 0.65, ease: 'easeOut' }} className="mt-7 max-w-3xl text-5xl font-bold leading-[0.98] tracking-[-0.065em] text-white sm:text-6xl lg:text-7xl">
-              India&apos;s finest, <span className="text-[#88d8e8]">delivered worldwide.</span>
+              Indian Spices, Dehydrated Ingredients & Home Textiles — <span className="text-[#88d8e8]">Exported from Surat, India</span>
             </motion.h1>
+            <motion.p variants={heroChildren} transition={{ duration: 0.6, ease: 'easeOut' }} className="mt-4 text-sm leading-6 text-white/90">
+              India&apos;s finest, delivered worldwide.
+            </motion.p>
             <motion.p variants={heroChildren} transition={{ duration: 0.6, ease: 'easeOut' }} className="mt-7 max-w-xl text-base leading-7 text-white/75 sm:text-lg sm:leading-8">
               Glovanta brings together premium spices, dehydrated ingredients, and home textiles for international buyers who appreciate dependable sourcing and clear communication.
             </motion.p>
@@ -53,6 +58,8 @@ export default function PremiumHome() {
           </motion.div>
         </div>
       </section>
+
+      <TrustStrip />
 
       <section className="bg-[#fbfaf7] py-20 sm:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-20 lg:px-8">
@@ -110,6 +117,8 @@ export default function PremiumHome() {
         </div>
       </section>
 
+      <CatalogueSection />
+
       <section className="bg-[#fbfaf7] py-20 sm:py-28">
         <div className="mx-auto max-w-4xl px-5 sm:px-6 lg:px-8">
           <div className="text-center">
@@ -138,7 +147,7 @@ export default function PremiumHome() {
             <div className="border-l-2 border-[#e3723e] pl-6">
               <h3 className="text-xl font-bold text-[#062b43]">Which Countries Does Glovanta Exim Ship To?</h3>
               <p className="mt-3 text-base leading-7 text-[#58717d]">
-                We ship to over 50 countries including the USA, UK, EU nations, Middle East, Southeast Asia, and Australia. Our team handles all documentation, customs clearance, and logistics coordination.
+                We supply international buyers worldwide, with established shipping routes to the USA, UK, Europe, Middle East, and Asia-Pacific. Our team handles all documentation, customs clearance, and logistics coordination.
               </p>
             </div>
 

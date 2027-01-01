@@ -34,7 +34,7 @@ export function DehydratedCategoriesManager() {
   const fetchCategories = async () => {
     try {
       setLoading(true);
-      const response = await fetch('/api/admin/dehydrated/categories');
+      const response = await fetch('/api/adm1715/dehydrated/categories');
       if (response.ok) {
         const data = await response.json();
         setCategories(data);
@@ -52,8 +52,8 @@ export function DehydratedCategoriesManager() {
     try {
       const method = editingId ? 'PUT' : 'POST';
       const url = editingId
-        ? `/api/admin/dehydrated/categories/${editingId}`
-        : '/api/admin/dehydrated/categories';
+        ? `/api/adm1715/dehydrated/categories/${editingId}`
+        : '/api/adm1715/dehydrated/categories';
 
       const response = await fetch(url, {
         method,
@@ -80,7 +80,7 @@ export function DehydratedCategoriesManager() {
     if (!confirm('Are you sure you want to delete this category?')) return;
 
     try {
-      const response = await fetch(`/api/admin/dehydrated/categories/${id}`, {
+      const response = await fetch(`/api/adm1715/dehydrated/categories/${id}`, {
         method: 'DELETE',
       });
 

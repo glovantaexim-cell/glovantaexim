@@ -11,14 +11,15 @@ import {
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.glovantaexim.com';
 
 export const metadata: Metadata = {
-  title: `Premium Export Company | ${SITE_CONFIG.name}`,
-  description: SITE_CONFIG.description,
+  title: 'Indian Spices, Dehydrated Products and Home Textiles Exporter | Glovanta Exim',
+  description: 'Bulk spices exporter India, dehydrated onion and garlic exporter, home and hotel textiles supplier. Private label, wholesale MOQ, samples and CoA. Export from Surat to USA, UK, Europe, Middle East.',
+  keywords: 'indian spices exporter, spices exporter in india, dehydrated onion exporter india, home textiles exporter india, bulk spices exporter india, indian spice supplier, export company in surat, private label spices india, bulk indian spices supplier',
   alternates: {
     canonical: SITE_URL,
   },
   openGraph: {
-    title: `Premium Export Company | ${SITE_CONFIG.name}`,
-    description: SITE_CONFIG.description,
+    title: 'Indian Spices, Dehydrated Products and Home Textiles Exporter | Glovanta Exim',
+    description: 'Bulk spices exporter India, dehydrated onion and garlic exporter, home and hotel textiles supplier. Private label, wholesale MOQ, samples and CoA. Export from Surat to USA, UK, Europe, Middle East.',
     type: 'website',
     url: SITE_URL,
     images: [
@@ -32,8 +33,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `Premium Export Company | ${SITE_CONFIG.name}`,
-    description: SITE_CONFIG.description,
+    title: 'Indian Spices, Dehydrated Products and Home Textiles Exporter | Glovanta Exim',
+    description: 'Bulk spices exporter India, dehydrated onion and garlic exporter, home and hotel textiles supplier. Private label, wholesale MOQ, samples and CoA. Export from Surat to USA, UK, Europe, Middle East.',
   },
 };
 
@@ -42,8 +43,8 @@ export default function HomePage() {
   const websiteSchema = getWebsiteSchema();
   const webpageSchema = getWebPageSchema({
     url: SITE_URL,
-    name: `Premium Export Company | ${SITE_CONFIG.name}`,
-    description: SITE_CONFIG.description,
+    name: 'Indian Spices, Dehydrated Onion & Garlic and Home Textiles Exporter from Surat | Glovanta Exim',
+    description: 'Glovanta Exim exports Indian spices, dehydrated onion, garlic and ginger, and home & hotel textiles from Surat, India. Bulk supply, private label, samples and CoA available.',
   });
 
   const faqSchema = getFAQPageSchema([
@@ -61,7 +62,7 @@ export default function HomePage() {
     },
     {
       question: 'Which Countries Does Glovanta Exim Ship To?',
-      answer: 'We ship to over 50 countries including the USA, UK, EU nations, Middle East, Southeast Asia, and Australia. Our team handles all documentation, customs clearance, and logistics coordination.',
+      answer: 'We are an Indian spices exporter, dehydrated products supplier and home textiles exporter serving international buyers worldwide. Primary export markets include USA, UK, Europe, Middle East (UAE, Saudi Arabia), and Asia-Pacific. Our export company in Surat handles all documentation, customs clearance, FOB and CIF shipments for smooth international deliveries.',
     },
     {
       question: 'What Is the Minimum Order Quantity?',

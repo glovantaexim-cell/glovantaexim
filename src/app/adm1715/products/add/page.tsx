@@ -26,7 +26,7 @@ function AddProductPageContent() {
 
   const fetchCategories = async () => {
     try {
-      const response = await fetch('/api/admin/categories');
+      const response = await fetch('/api/adm1715/categories');
       if (response.ok) {
         const data = await response.json();
         setCategories(data);
@@ -64,7 +64,7 @@ function AddProductPageContent() {
     setIsLoading(true);
 
     try {
-      const response = await fetch('/api/admin/products', {
+      const response = await fetch('/api/adm1715/products', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

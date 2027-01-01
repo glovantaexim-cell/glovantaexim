@@ -12,7 +12,7 @@ function verifyAuth(req: NextRequest) {
 }
 
 /**
- * GET /api/admin/dehydrated/images
+ * GET /api/adm1715/dehydrated/images
  * Get product images with optional product filter
  */
 export async function GET(req: NextRequest) {
@@ -39,7 +39,7 @@ export async function GET(req: NextRequest) {
 }
 
 /**
- * POST /api/admin/dehydrated/images
+ * POST /api/adm1715/dehydrated/images
  * Upload a new image
  */
 export async function POST(req: NextRequest) {
@@ -138,7 +138,7 @@ export async function POST(req: NextRequest) {
 }
 
 /**
- * PUT /api/admin/dehydrated/images/[id]
+ * PUT /api/adm1715/dehydrated/images/[id]
  * Update image details
  */
 export async function PUT(req: NextRequest) {
@@ -251,7 +251,7 @@ export async function PUT(req: NextRequest) {
 }
 
 /**
- * DELETE /api/admin/dehydrated/images/[id]
+ * DELETE /api/adm1715/dehydrated/images/[id]
  * Delete an image
  */
 export async function DELETE(req: NextRequest) {

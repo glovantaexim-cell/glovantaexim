@@ -12,22 +12,22 @@ import {
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.glovantaexim.com';
 
 export const metadata: Metadata = {
-  title: spicesCategory.heroTitle,
-  description: spicesCategory.description,
-  keywords: spicesCategoryKeywords,
+  title: 'Bulk Spices Exporter in India | Wholesale Indian Spices | Glovanta Exim',
+  description: 'Bulk spices exporter India - whole spices, ground spices, spice powder supplier. Wholesale Indian spices for USA, UK, Europe. Private label, FOB/CIF terms, MOQ, samples available.',
+  keywords: 'bulk spices exporter in india, whole spices exporter, ground spices exporter, spice powder supplier india, wholesale indian spices, spices exporter, indian spices supplier',
   alternates: {
     canonical: `${SITE_URL}/products/spices`,
   },
   openGraph: {
-    title: spicesCategory.heroTitle,
-    description: spicesCategory.description,
+    title: 'Bulk Spices Exporter in India | Wholesale Indian Spices',
+    description: 'Bulk spices exporter India - whole spices, ground spices, spice powder supplier. Wholesale Indian spices for USA, UK, Europe. Private label, FOB/CIF terms, MOQ, samples available.',
     type: 'website',
     url: `${SITE_URL}/products/spices`,
   },
   twitter: {
     card: 'summary_large_image',
-    title: spicesCategory.heroTitle,
-    description: spicesCategory.description,
+    title: 'Bulk Spices Exporter in India | Wholesale Indian Spices',
+    description: 'Bulk spices exporter India - whole spices, ground spices, spice powder supplier. Wholesale Indian spices for USA, UK, Europe. Private label, FOB/CIF terms, MOQ, samples available.',
   },
 };
 
@@ -107,17 +107,17 @@ export default function SpicesProductsPage() {
         </div>
         <div className="container relative z-10 mx-auto px-4">
           <div className="mx-auto max-w-4xl text-center">
-            <h1 className="mb-6 text-5xl font-bold drop-shadow-lg md:text-6xl">Spices</h1>
+            <h1 className="mb-6 text-5xl font-bold drop-shadow-lg md:text-6xl">Bulk Spices Exporter in India</h1>
             <p className="mx-auto max-w-2xl text-xl text-white drop-shadow-md">
-              Browse Indian spices in whole and ground forms with international shipping, OEM options, and inquiry support.
+              Wholesale Indian spices supplier - whole spices, ground spices, and spice powders for international B2B buyers. Export to USA, UK, Europe, Middle East with FOB/CIF terms.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Link href="#catalog" className="inline-flex items-center gap-2 rounded-full bg-orange-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-orange-700">
-                Explore catalog
+                Browse bulk spices catalog
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link href="/contact#inquiry-form" className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20">
-                Request quotation
+                Request wholesale quote
               </Link>
             </div>
           </div>

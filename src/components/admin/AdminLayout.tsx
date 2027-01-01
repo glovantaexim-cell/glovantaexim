@@ -117,7 +117,7 @@ export function AdminLayout({
   const handleLogout = () => {
     localStorage.removeItem('adminAuth');
     localStorage.removeItem('adminEmail');
-    router.push('/admin/login');
+    router.push('/adm1715/login');
   };
 
   const toggleMenu = (id: string) => {

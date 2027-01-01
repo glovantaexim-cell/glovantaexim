@@ -48,7 +48,7 @@ export function DehydratedProductsManager({
   const fetchProducts = async () => {
     try {
       setLoading(true);
-      const response = await fetch('/api/admin/dehydrated/products');
+      const response = await fetch('/api/adm1715/dehydrated/products');
       if (response.ok) {
         const data = await response.json();
         setProducts(data);
@@ -84,7 +84,7 @@ export function DehydratedProductsManager({
     if (!confirm('Are you sure you want to delete this product?')) return;
 
     try {
-      const response = await fetch(`/api/admin/dehydrated/products/${id}`, {
+      const response = await fetch(`/api/adm1715/dehydrated/products/${id}`, {
         method: 'DELETE',
       });
 
@@ -102,7 +102,7 @@ export function DehydratedProductsManager({
       const product = products.find((p) => p.id === id);
       if (!product) return;
 
-      const response = await fetch('/api/admin/dehydrated/products', {
+      const response = await fetch('/api/adm1715/dehydrated/products', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

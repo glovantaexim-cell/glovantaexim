@@ -53,12 +53,11 @@ export const PRODUCT_CATEGORIES = [
 ];
 
 export const CERTIFICATIONS = [
-  'ISO 9001:2015',
-  'HACCP Certified',
-  'FSSAI Licensed',
-  'Organic Certified',
-  'GMP Certified',
-  'Export License',
+  'IEC (Import Export Code)',
+  'GST Registration',
+  'FSSAI Central Licence',
+  'Spices Board CRES',
+  'APEDA Registration',
 ];
 
 export const INDUSTRIES_SERVED = [
@@ -150,7 +149,7 @@ export const WHY_CHOOSE_US = [
   },
   {
     title: 'Global Reach',
-    description: 'Exporting to 50+ countries with established logistics networks',
+    description: 'Worldwide export with established logistics networks',
     icon: 'globe',
   },
   {
@@ -160,7 +159,7 @@ export const WHY_CHOOSE_US = [
   },
   {
     title: 'Expert Support',
-    description: '24/7 customer service with dedicated account managers',
+    description: 'Responsive customer service with dedicated support for export requirements',
     icon: 'headphones',
   },
 ];

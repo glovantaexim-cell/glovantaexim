@@ -12,22 +12,32 @@ import {
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.glovantaexim.com';
 
 export const metadata: Metadata = {
-  title: dehydratedCategory.heroTitle,
-  description: dehydratedCategory.description,
-  keywords: dehydratedCategoryKeywords,
+  title: 'Dehydrated Onion and Garlic Exporter in India | Bulk Supplier | Glovanta Exim',
+  description: 'Dehydrated onion and garlic exporter in India. Wholesale supplier of onion flakes, garlic powder, dehydrated vegetables for USA, UK, Europe. FOB/CIF terms, private label, MOQ 500 kg.',
+  keywords: [
+    'dehydrated onion and garlic exporter in india',
+    'dehydrated onion exporter',
+    'dehydrated garlic exporter',
+    'onion flakes exporter india',
+    'garlic powder exporter india',
+    'bulk dehydrated vegetables',
+    'wholesale dehydrated products',
+    'dehydrated onion supplier india',
+    'dehydrated garlic supplier india',
+  ],
   alternates: {
     canonical: `${SITE_URL}/products/dehydrated`,
   },
   openGraph: {
-    title: dehydratedCategory.heroTitle,
-    description: dehydratedCategory.description,
+    title: 'Dehydrated Onion and Garlic Exporter in India | Bulk Supplier',
+    description: 'Dehydrated onion and garlic exporter in India. Wholesale supplier for USA, UK, Europe. FOB/CIF terms, private label support.',
     type: 'website',
     url: `${SITE_URL}/products/dehydrated`,
   },
   twitter: {
     card: 'summary_large_image',
-    title: dehydratedCategory.heroTitle,
-    description: dehydratedCategory.description,
+    title: 'Dehydrated Onion and Garlic Exporter in India',
+    description: 'Bulk supplier of dehydrated onion flakes, garlic powder, and vegetables for export.',
   },
 };
 
@@ -107,17 +117,17 @@ export default function DehydratedProductsPage() {
         </div>
         <div className="container relative z-10 mx-auto px-4">
           <div className="mx-auto max-w-4xl text-center">
-            <h1 className="mb-6 text-5xl font-bold drop-shadow-lg md:text-6xl">Dehydrated Products</h1>
+            <h1 className="mb-6 text-5xl font-bold drop-shadow-lg md:text-6xl">Dehydrated Onion and Garlic Exporter in India</h1>
             <p className="mx-auto max-w-2xl text-xl text-white drop-shadow-md">
-              Browse dehydrated vegetables, ground ingredients, flakes, minced formats, and herbal items with international shipping, OEM options, and inquiry support.
+              Wholesale supplier of dehydrated onion flakes, garlic powder, and dehydrated vegetables for international B2B buyers. Export to USA, UK, Europe with FOB/CIF terms, bulk supply, and private label support.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Link href="#catalog" className="inline-flex items-center gap-2 rounded-full bg-sky-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-sky-700">
-                Explore catalog
+                Browse bulk dehydrated products
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link href="/contact#inquiry-form" className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20">
-                Request quotation
+                Request wholesale quote
               </Link>
             </div>
           </div>

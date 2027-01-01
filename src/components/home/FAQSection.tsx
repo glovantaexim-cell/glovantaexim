@@ -13,35 +13,35 @@ import Link from 'next/link';
 const faqs = [
   {
     question: 'What products do you export?',
-    answer: 'We specialize in three main categories: premium Indian spices (turmeric, red chilli, cumin, etc.), dehydrated products (onion powder, garlic powder, vegetable powders), and textile products (bedsheets, towels, hotel linen, hospital linen).',
+    answer: 'We specialize in three main categories: premium Indian spices (turmeric, red chilli, cumin, coriander, black pepper, cardamom, and more), dehydrated products (onion, garlic, ginger, tomato, and herbal powders), and home & hotel textiles (bed linen, bath linen, table linen).',
   },
   {
     question: 'Which countries do you export to?',
-    answer: 'We export to over 50 countries across North America, Europe, Asia, Australia, and the Middle East. Our major markets include the USA, UK, Germany, Australia, UAE, and Singapore.',
+    answer: 'We supply international buyers worldwide, with established shipping routes to the USA, UK, Europe, Middle East, and Asia-Pacific. Our team handles all documentation, customs clearance, and logistics coordination for smooth international deliveries.',
   },
   {
-    question: 'What certifications do you have?',
-    answer: 'We hold ISO 9001:2015, HACCP, FSSAI License, Organic Certification, GMP Certification, and all necessary export licenses. Quality and compliance are our top priorities.',
+    question: 'What certifications and registrations do you have?',
+    answer: 'Glovanta Exim holds IEC (Import Export Code), GST, FSSAI Central Licence, Spices Board CRES, and APEDA registrations. Product-specific manufacturer certificates (ISO, organic, kosher, halal, HACCP) are available from our manufacturing partners on request. We provide Certificate of Analysis (CoA) with all shipments.',
   },
   {
     question: 'What is your minimum order quantity (MOQ)?',
-    answer: 'MOQ varies by product category. For spices and dehydrated products, it typically starts from 500 kg. For textiles, it depends on the specific item. Contact us for detailed MOQ information.',
+    answer: 'MOQ varies by product category and packaging type. For spices and dehydrated products, it typically starts from 500 kg to 1 MT. For textiles, it depends on the specific item and customization requirements. Contact us for detailed MOQ information for your specific needs.',
   },
   {
     question: 'How long does shipping take?',
-    answer: 'Shipping time depends on the destination and shipping method. Typically, sea freight takes 15-30 days, while air freight takes 5-7 days. We provide complete tracking information for all shipments.',
+    answer: 'Shipping time depends on the destination and shipping method. Typically, sea freight takes 15-30 days, while air freight takes 5-7 days. We provide complete tracking information and documentation for all shipments.',
   },
   {
     question: 'Can you provide product samples?',
-    answer: 'Yes, we offer samples for quality evaluation. Sample costs and shipping charges apply, which can be adjusted against your first bulk order.',
+    answer: 'Yes, we offer samples for quality evaluation before bulk orders. Sample costs and shipping charges apply. This ensures you can verify our quality meets your standards before committing to larger shipments.',
   },
   {
     question: 'What payment terms do you accept?',
-    answer: 'We accept various payment terms including LC (Letter of Credit), TT (Telegraphic Transfer), and advance payment for new clients. Payment terms can be negotiated based on order value and client relationship.',
+    answer: 'We accept various payment terms including LC (Letter of Credit), TT (Telegraphic Transfer), and advance payment for new clients. Payment terms can be negotiated based on order value and business relationship.',
   },
   {
     question: 'Do you offer customization and private labeling?',
-    answer: 'Absolutely! We provide custom packaging, private labeling, and can tailor products to your specific requirements. Our team works closely with you to create solutions that match your brand needs.',
+    answer: 'Yes! We provide custom packaging, private labeling, and can tailor products to your specific requirements including packing sizes, grades, and branding. Our team works closely with you to create solutions that match your brand and market needs.',
   },
 ];
 

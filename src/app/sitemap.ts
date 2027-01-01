@@ -1,71 +1,124 @@
 import { MetadataRoute } from 'next';
-import { PRODUCT_CATEGORIES } from '@/lib/constants';
-import { dehydratedProducts } from '@/lib/dehydrated-products';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.glovantaexim.com';
+  const currentDate = new Date().toISOString();
 
-  const staticPages: MetadataRoute.Sitemap = [
+  // Core pages with high priority
+  const routes = [
     {
       url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
       priority: 1.0,
     },
     {
       url: `${baseUrl}/about`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/products`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
       priority: 0.9,
     },
     {
       url: `${baseUrl}/contact`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/privacy-policy`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
-    {
-      url: `${baseUrl}/terms`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
-      priority: 0.3,
+      url: `${baseUrl}/blog`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.7,
     },
   ];
 
-  const categoryPages: MetadataRoute.Sitemap = PRODUCT_CATEGORIES.map((category) => ({
-    url: `${baseUrl}/products/${category.slug}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly' as const,
-    priority: 0.8,
-  }));
-
-  const dehydratedLandingPage: MetadataRoute.Sitemap = [
+  // Product category pages
+  const categories = [
+    {
+      url: `${baseUrl}/products/spices`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
     {
       url: `${baseUrl}/products/dehydrated`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/products/textile`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
       priority: 0.9,
     },
   ];
 
-  const dehydratedProductPages: MetadataRoute.Sitemap = dehydratedProducts.map((product) => ({
-    url: `${baseUrl}/products/dehydrated/${product.slug}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly' as const,
-    priority: 0.7,
+  // Individual product pages - Spices
+  const spiceProducts = [
+    'turmeric-powder',
+    'cumin-seeds',
+    'coriander-seeds',
+    'red-chilli-powder',
+    'black-pepper',
+    'green-cardamom',
+    'cloves',
+    'cinnamon',
+    'mustard-seeds',
+    'fennel-seeds',
+    'fenugreek-seeds',
+    'ajwain',
+  ].map(slug => ({
+    url: `${baseUrl}/products/spices/${slug}`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
   }));
 
-  return [...staticPages, ...categoryPages, ...dehydratedLandingPage, ...dehydratedProductPages];
+  // Individual product pages - Dehydrated
+  const dehydratedProducts = [
+    'dehydrated-white-onion-flakes',
+    'dehydrated-white-onion-powder',
+    'dehydrated-red-onion-flakes',
+    'dehydrated-garlic-flakes',
+    'dehydrated-garlic-powder',
+    'dehydrated-ginger-powder',
+    'dehydrated-tomato-powder',
+    'dehydrated-beetroot-powder',
+    'moringa-powder',
+  ].map(slug => ({
+    url: `${baseUrl}/products/dehydrated/${slug}`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  }));
+
+  // Individual product pages - Textile
+  const textileProducts = [
+    'hotel-bed-sheets',
+    'hotel-pillowcases',
+    'bath-towels',
+    'hand-towels',
+    'table-linens',
+    'duvet-covers',
+  ].map(slug => ({
+    url: `${baseUrl}/products/textile/${slug}`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  }));
+
+  return [
+    ...routes,
+    ...categories,
+    ...spiceProducts,
+    ...dehydratedProducts,
+    ...textileProducts,
+  ];
 }

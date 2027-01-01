@@ -80,8 +80,8 @@ export default async function CategoryPage({ params }: Props) {
       answer: 'Yes, we provide samples for quality evaluation. Sample costs and shipping charges apply, which can be adjusted against your first bulk order.',
     },
     {
-      question: 'What certifications do your products have?',
-      answer: 'All our products are backed by international certifications including ISO 9001:2015, HACCP, FSSAI, and relevant organic certifications where applicable.',
+      question: 'What certifications and registrations do you have?',
+      answer: 'Glovanta Exim holds IEC, GST, FSSAI Central Licence, Spices Board CRES, and APEDA registrations. Product-specific manufacturer certificates (ISO, organic, kosher, halal, HACCP) are available from our manufacturing partners on request. We provide Certificate of Analysis (CoA) with all shipments.',
     },
     {
       question: 'Can you customize packaging?',
