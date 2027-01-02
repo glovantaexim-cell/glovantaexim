@@ -42,7 +42,7 @@ export default function EditBlogPage() {
 
   const fetchBlog = async (id: string) => {
     try {
-      const response = await fetch(`/api/admin/blogs/${id}`);
+      const response = await fetch(`/api/adm1715/blogs/${id}`);
       if (response.ok) {
         const blog = await response.json();
         setFormData({
@@ -217,9 +217,8 @@ export default function EditBlogPage() {
     if (!id) return;
 
     try {
-      console.log('[Frontend] Sending PUT request to /api/admin/blogs/' + id);
-      
-      const response = await fetch(`/api/admin/blogs/${id}`, {
+      console.log('[Frontend] Sending PUT request to /api/adm1715/blogs/' + id);
+      const response = await fetch(`/api/adm1715/blogs/${id}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),

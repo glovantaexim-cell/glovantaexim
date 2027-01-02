@@ -107,10 +107,10 @@ export default function AdminDashboard() {
             </div>
             <BlogManager
               onEdit={(id) => {
-                window.location.href = `/admin/blogs/edit/${id}`;
+                window.location.href = `/adm1715/blogs/edit/${id}`;
               }}
               onViewBlog={(id) => {
-                window.location.href = `/admin/blogs/view/${id}`;
+                window.location.href = `/adm1715/blogs/view/${id}`;
               }}
               onAddBlog={() => {
                 window.location.href = '/adm1715/blogs/add';

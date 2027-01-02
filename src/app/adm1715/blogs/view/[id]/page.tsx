@@ -21,7 +21,7 @@ export default function ViewBlogPage() {
 
   const fetchBlog = async (id: string) => {
     try {
-      const response = await fetch(`/api/admin/blogs/${id}`);
+      const response = await fetch(`/api/adm1715/blogs/${id}`);
       if (response.ok) {
         const blogData = await response.json();
         setBlog(blogData);
@@ -83,7 +83,7 @@ export default function ViewBlogPage() {
             <p className="text-slate-500 mt-2">Blog Post Details</p>
           </div>
           <button
-            onClick={() => router.push(`/admin/blogs/edit/${blog.id}`)}
+            onClick={() => router.push(`/adm1715/blogs/edit/${blog.id}`)}
             className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium flex items-center gap-2"
           >
             <Edit2 className="w-4 h-4" />

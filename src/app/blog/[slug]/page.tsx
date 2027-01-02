@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation';
 import { Calendar, User, Clock, ArrowLeft, Share2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 import { db } from '@/db';
 import { blogs } from '@/db/schema';
 import { eq } from 'drizzle-orm';
@@ -205,29 +207,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             )}
 
             <div className="prose prose-lg max-w-none blog-html-content">
-              <div 
-                dangerouslySetInnerHTML={{ 
-                  __html: (() => {
-                    const content = post.content.trim();
-                    
-                    // Check if content already contains HTML tags
-                    const hasHTMLTags = /<(p|div|h1|h2|h3|table|ul|ol|article|section)/i.test(content);
-                    
-                    if (hasHTMLTags) {
-                      // Content is already HTML, use it directly
-                      return content;
-                    } else {
-                      // Content is plain text, convert to HTML
-                      return content
-                        .replace(/\n{3,}/g, '\n\n')
-                        .replace(/\n\n/g, '</p><p>')
-                        .replace(/\n/g, '<br />')
-                        .replace(/^/, '<p>')
-                        .replace(/$/, '</p>');
-                    }
-                  })()
-                }}
-              />
+              {(() => {
+                const content = post.content.trim();
+                const hasHTMLTags = /<(p|div|h1|h2|h3|table|ul|ol|article|section)/i.test(content);
+
+                return hasHTMLTags
+                  ? <div dangerouslySetInnerHTML={{ __html: content }} />
+                  : <ReactMarkdown remarkPlugins={[remarkGfm]}>{content}</ReactMarkdown>;
+              })()}
             </div>
 
             <style dangerouslySetInnerHTML={{ __html: `
@@ -266,6 +253,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 margin-bottom: 1rem;
                 color: #111827;
                 line-height: 1.4;
+              }
+
+              .blog-html-content h4 {
+                font-size: 1.25rem;
+                font-weight: 600;
+                margin-top: 1.75rem;
+                margin-bottom: 0.75rem;
+                color: #111827;
+                line-height: 1.5;
               }
               
               .blog-html-content ul {
